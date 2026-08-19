@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sequence_journal_entry" model="ir.sequence">
+        <field name="name">Journal Entry</field>
+        <field name="code">invoice_approval_management.account_move</field>
+        <field name="padding">4</field>
+    </record>
+</odoo>
